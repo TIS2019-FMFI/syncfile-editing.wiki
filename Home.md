@@ -11,7 +11,7 @@ prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
 	3. Organizácia
 	4.Rozdelenie úloh
 
-Výsledky stretnutia
+## Výsledky stretnutia
 
 	1. Úvod: stretnutie prebehlo 11:20 po Tisku sme sa presunuli do počítačovej miestnosti.
 	
@@ -24,5 +24,5 @@ Výsledky stretnutia
 	4. Rozdelili sme si úloh tak že Aďa Hájna nám pripravý kostru našeho katalógu po prípade niečo vyplní a Robert Sternmuller a Šimon Drastich ho vyplnia.
 	Následne Michal Horváth dokument skontrolu po prípade poupravuje.
 
-Naplánované úlohy
+## Naplánované úlohy
 	V piatok spojíme sily a vytvoríme výsledný katalóg požiadaviek.
