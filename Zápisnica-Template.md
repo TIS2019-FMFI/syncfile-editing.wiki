@@ -1,9 +1,9 @@
 # Zápisnica stretnutia tímu
-## dátum:
+### dátum:
 
-## čas:
+### čas:
 
-## prítomní:
+### prítomní:
 
 ## Agenda
 ## Výsledky stretnutia
