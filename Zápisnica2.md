@@ -24,7 +24,7 @@ prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
 	4. Spoločne sme zanalyzovali existujúci kód media-block-playeru aby sme mali prehľad o 
 	tom ako sú už existujúce komponenty implementované.
 
-	5. Rozdelenie úloh: Robert s Michalom zapracujú pripomienky ku katológu požiadaviek.
+	5. Rozdelenie úloh: Všetci zapracujeme pripomienky ku katológu požiadaviek.
 	Šimon naforkuje existujúci kód do nášho repozitára. 
 
 
