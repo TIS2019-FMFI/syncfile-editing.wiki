@@ -5,14 +5,14 @@ dátum: 17.10.2019
 
 prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
 
-## Agenda 
+== Agenda ==
 # Úvod
 # Vytvorenie Issues
 # Branch editing
 # Existing Code analyze
 # Rozdelenie úloh
 
-## Výsledky stretnutia
+== Výsledky stretnutia ==
 
 # Úvod: stretnutie prebehlo o 8:40 v počítačovom labe M-217.
 # Aďa vytvorila nové issues a rozdelili sme ich do kariet.
@@ -21,6 +21,6 @@ prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
 # Rozdelenie úloh: Všetci zapracujeme pripomienky ku katológu požiadaviek. Šimon naforkuje existujúci kód do nášho repozitára. 
 
 
-## Naplánované úlohy
+== Naplánované úlohy ==
 
 Zapracovať a odovzdať výsledný katalóg požiadaviek, pripraviť si a naforkovať existujúci kód. 
