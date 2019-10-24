@@ -7,13 +7,14 @@ prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
 
 == Agenda ==
 # Úvod
+# Diskusia
 # Rozdelenie úloh
 
 == Výsledky stretnutia ==
 
 # Úvod: stretnutie prebehlo o 9:15 v počítačovom labe M-217.
-
-# Rozdelenie úloh: Každý si vybral 
+# Prediskutovali sme návrh implementácie a katalóg požiadaviek.
+# Rozdelenie úloh: Rovnomerne sme si rozdelili úlohy medzi sebou.
 
 
 == Naplánovanie úloh a zodpovedností ==
