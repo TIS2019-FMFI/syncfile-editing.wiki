@@ -19,10 +19,10 @@ prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
 
 == Naplánovanie úloh a zodpovedností ==
 
-Šimon 
+Šimon spraví nový stavový diagram
 
-Aďa 
+Aďa zapracuje pripomienky k dátovému modelu a odošle katalóg požiadaviek.
 
-Robert 
+Robert spraví komponent diagram.
 
-Michal 
+Michal zapracuje pripomienky k class diagramu.
