@@ -1,0 +1,28 @@
+== Zápisnica stretnutia tímu TheCrazyPythons ==
+dátum: 19.11.2019
+
+čas: 11:30
+
+prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
+
+== Agenda ==
+# Úvod
+# Diskusia
+# Rozdelenie úloh
+
+== Výsledky stretnutia ==
+
+# Úvod: stretnutie prebehlo o 9:15 v počítačovom labe M-217.
+# Prediskutovali sme návrh, diagramy, časový plán.
+# Rozdelenie úloh: Rovnomerne sme si rozdelili úlohy medzi sebou.
+
+
+== Naplánovanie úloh a zodpovedností ==
+
+Šimon spraví nový stavový diagram
+
+Aďa zapracuje pripomienky k dátovému modelu a odošle katalóg požiadaviek.
+
+Robert spraví komponent diagram.
+
+Michal zapracuje pripomienky k class diagramu.
