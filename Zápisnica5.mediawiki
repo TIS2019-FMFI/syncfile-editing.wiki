@@ -21,5 +21,5 @@ prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
 
 == Naplánovanie úloh a zodpovedností ==
 
-  Dopracujeme úlohy ktoré sme si rozdelili na poslednom stretnutí.
-  Všetci si naštudujeme player.js, howler.js.
+Dopracujeme úlohy ktoré sme si rozdelili na poslednom stretnutí.
+Všetci si naštudujeme player.js, howler.js.
