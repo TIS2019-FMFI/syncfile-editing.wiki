@@ -7,7 +7,6 @@ prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
 
 == Agenda ==
 # Úvod
-# Zosynchronizovanie práce
 # Rozdelenie úloh
 
 == Výsledky stretnutia ==
@@ -18,6 +17,6 @@ prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
 
 == Naplánovanie úloh a zodpovedností ==
 
-Michal dokončí class diagram.
+Michal zapracuje pripomienky ku class diagramu a vytvorí nové issues ohľadom implementácie.
 Robo zapracuje pripomienky používateľského rozhrania.
-Aďa a Šimon napíšu testovacie scenáre Michal a Robert ich skontrolujú.
+Aďa a Šimon napíšu testovacie scenáre a Robert ich skontrolujú.
