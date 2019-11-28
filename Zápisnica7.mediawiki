@@ -1,0 +1,21 @@
+== Zápisnica stretnutia tímu TheCrazyPythons ==
+dátum: 28.11.2019
+
+čas: 9:30
+
+prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
+
+== Agenda ==
+# Úvod
+# Rozdelenie úloh
+
+== Výsledky stretnutia ==
+
+# Úvod: stretnutie prebehlo o 9:30 v počítačovom labe M-217.
+# Rozdelenie úloh: Rovnomerne sme si rozdelili úlohy medzi sebou.
+
+
+== Naplánovanie úloh a zodpovedností ==
+
+Aďa a Šimon dopíšu testovacie scenáre.
+Michal a Robert skontrolujú testovacie scenáre.
