@@ -17,12 +17,12 @@ prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
 
 == Naplánovanie úloh a zodpovedností ==
 
-Testovacie Scenáre
+*Testovacie Scenáre*
 
 Aďa a Šimon dopíšu testovacie scenáre.
 Michal a Robert skontrolujú testovacie scenáre.
 
-Implementácie
+*Implementácie*
 
 Aďa issue #9
 Šimon issue #8
