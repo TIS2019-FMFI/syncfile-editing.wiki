@@ -1,0 +1,19 @@
+== Zápisnica stretnutia tímu TheCrazyPythons ==
+dátum: 3.12.2019
+
+čas: 12:10
+
+prítomní: Aďa Hájna, Michal Horváth, Šimon Drastich, Robert Sternmuller
+
+== Agenda ==
+# Úvod
+# Stretnutie s zadávateľom 
+# Prediskutovanie projektu 
+
+== Výsledky stretnutia ==
+
+# Úvod: stretnutie prebehlo o 12:10 v počítačovom labe M-217.
+# Prediskutovanie projektu: Prediskutovali sme s zadávateľom problémy a možné prekážky v implementácií. Dali sme
+odsúhlasiť zmenu používateľského rozhrania.
+
+Prediskutovali sme aj to ako sa budú jednotlivé veci implementovať v závyslostí od druhých.
