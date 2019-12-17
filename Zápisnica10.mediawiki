@@ -18,6 +18,7 @@ prítomní: Aďa Hájna, Michal Horváth,  Robert Sternmuller, Šimon Drastich
 
 == Rozdelenie zodpovedností ==
 '''Implementácie'''
+
 Aďa: editBlockViewController.js
 
 Robert: syncFileEditViewController.js
