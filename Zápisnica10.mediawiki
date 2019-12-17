@@ -1,0 +1,24 @@
+== Zápisnica stretnutia tímu TheCrazyPythons ==
+dátum: 10.12.2019
+
+čas: 11:20
+
+prítomní: Aďa Hájna, Michal Horváth,  Robert Sternmuller, Šimon Drastich
+
+== Agenda ==
+# Úvod
+# Implementácia
+# Rozdelenie zodpovedností
+
+== Výsledky stretnutia ==
+
+# Úvod: stretnutie prebehlo o 11:20 v počítačovom labe M-217.
+
+# Implementácia: spoločne sme začali spájaním tried ktoré sme si naprogramovali v predchádzajúcom týždni.
+
+# Rozdelenie zodpovedností: Aďa: editBlockViewController.js
+Robert: syncFileEditViewController.js
+Michal: syncFileDownloadViewController.js
+Šimon: filesPickerViewController.js
+
+Robert a Michal: skontrolovať testovacie scenáre a poupravovať ich v prípade potreby
