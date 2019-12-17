@@ -30,3 +30,5 @@ Michal: syncFileDownloadViewController.js
 
 '''Testovacie scenáre'''
 Robert a Michal: skontrolovať testovacie scenáre a poupravovať ich v prípade potreby
+
++ spísať zoznam požiadaviek z katalógu ktoré nie su zahrnuté v testovacích scenároch
